@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Hanging ring -->
+    <path
+        android:pathData="M54,23 m-4.5,0 a4.5,4.5 0 1,0 9,0 a4.5,4.5 0 1,0 -9,0"
+        android:strokeWidth="2.8"
+        android:strokeColor="#4A3830"
+        android:fillColor="#F5C97B" />
+    <!-- Lantern dome cap -->
+    <path
+        android:pathData="M39,40 C39,31 46,27 54,27 C62,27 69,31 69,40 Z"
+        android:fillColor="#E39B6D"
+        android:strokeWidth="2.8"
+        android:strokeColor="#4A3830"
+        android:strokeLineJoin="round" />
+    <!-- Lantern rim top -->
+    <path
+        android:pathData="M36,40 L72,40 C74,40 74,44 72,44 L36,44 C34,44 34,40 36,40 Z"
+        android:fillColor="#F2C879"
+        android:strokeWidth="2.6"
+        android:strokeColor="#4A3830"
+        android:strokeLineJoin="round" />
+    <!-- Warm glowing lantern body -->
+    <path
+        android:pathData="M39,44 L69,44 L65,71 C64.5,73 63,74 61,74 L47,74 C45,74 43.5,73 43,71 Z"
+        android:fillColor="#FFE5A3"
+        android:strokeWidth="2.8"
+        android:strokeColor="#4A3830"
+        android:strokeLineJoin="round" />
+    <!-- Soft inner glass arch -->
+    <path
+        android:pathData="M48,70 L48,54 C48,50 51,48 54,48 C57,48 60,50 60,54 L60,70 Z"
+        android:fillColor="#FFF8E2"
+        android:strokeWidth="2.0"
+        android:strokeColor="#C68952" />
+    <!-- Side window lines -->
+    <path
+        android:pathData="M43,45 L46,72 M65,45 L62,72"
+        android:strokeWidth="2.0"
+        android:strokeColor="#C68952" />
+    <!-- Bottom flame drop -->
+    <path
+        android:pathData="M54,56 C56.5,59 57,62 54,64 C51,62 51.5,59 54,56 Z"
+        android:fillColor="#F08A6C" />
+    <!-- Bottom base -->
+    <path
+        android:pathData="M41,74 L67,74 C69,74 69,78 67,78 L41,78 C39,78 39,74 41,74 Z"
+        android:fillColor="#F2C879"
+        android:strokeWidth="2.6"
+        android:strokeColor="#4A3830"
+        android:strokeLineJoin="round" />
+    <!-- Cute small shelf underneath -->
+    <path
+        android:pathData="M29,82 L79,82 C81.5,82 81.5,86 79,86 L29,86 C26.5,86 26.5,82 29,82 Z"
+        android:fillColor="#C6956C"
+        android:strokeWidth="2.4"
+        android:strokeColor="#4A3830"
+        android:strokeLineJoin="round" />
+</vector>

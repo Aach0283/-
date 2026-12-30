@@ -1,0 +1,137 @@
+<resources>
+    <string name="app_name">سوق الترتيب</string>
+
+    <!-- Navigation & General -->
+    <string name="title_souq">سوق الترتيب</string>
+    <string name="subtitle_souq">رحلة عبر أربع مدن وفصول</string>
+    <string name="btn_play">ابدأ الرحلة</string>
+    <string name="btn_continue">تابع الرحلة</string>
+    <string name="btn_levels">خريطة الأسواق</string>
+    <string name="btn_back">رجوع</string>
+    <string name="btn_home">الرئيسية</string>
+    <string name="btn_undo">تراجع</string>
+    <string name="btn_restart">إعادة</string>
+    <string name="btn_hint">تلميح</string>
+    <string name="btn_next_level">المرحلة التالية</string>
+    <string name="btn_replay_level">إعادة المرحلة</string>
+    <string name="btn_all_levels">خريطة الأسواق</string>
+
+    <!-- Seasons & Time of Day -->
+    <string name="season_summer">صيف</string>
+    <string name="season_autumn">خريف</string>
+    <string name="season_spring">ربيع</string>
+    <string name="season_winter">شتاء</string>
+    <string name="time_day">نهار</string>
+    <string name="time_night">ليل</string>
+    <string name="cd_toggle_time">تبديل الليل والنهار</string>
+
+    <!-- 4 Arab Cities / Chapters -->
+    <string name="city_baghdad">بغداد</string>
+    <string name="country_iraq">العراق</string>
+    <string name="stamp_baghdad">ختم بغداد</string>
+
+    <string name="city_marrakesh">مراكش</string>
+    <string name="country_morocco">المغرب</string>
+    <string name="stamp_marrakesh">ختم مراكش</string>
+
+    <string name="city_cairo">القاهرة</string>
+    <string name="country_egypt">مصر</string>
+    <string name="stamp_cairo">ختم القاهرة</string>
+
+    <string name="city_damascus">دمشق</string>
+    <string name="country_syria">سوريا</string>
+    <string name="stamp_damascus">ختم دمشق</string>
+
+    <string name="chapter_header">%1$s · %2$s (%3$s)</string>
+    <string name="chapter_unlocked_badge">مدينة وفصل جديد: %1$s!</string>
+    <string name="stamps_progress">الأختام: %1$d / 4</string>
+    <string name="label_coins">%1$d</string>
+    <string name="cd_coins">عملات السوق</string>
+    <string name="hint_cost_label">تلميح (%1$d)</string>
+    <string name="hint_free_label">تلميح</string>
+
+    <!-- HUD & Status -->
+    <string name="label_level">المرحلة %1$d</string>
+    <string name="label_moves">الحركات: %1$d</string>
+    <string name="label_best">الأفضل: %1$d</string>
+    <string name="label_progress">المنجز: %1$d / %2$d</string>
+    <string name="label_completed">مكتملة</string>
+    <string name="label_locked">مغلقة</string>
+    <string name="label_haptics_on">إيقاف الاهتزاز اللطيف</string>
+    <string name="label_haptics_off">تفعيل الاهتزاز اللطيف</string>
+    <string name="label_sound_on">كتم الأصوات اللطيفة</string>
+    <string name="label_sound_off">تفعيل الأصوات اللطيفة</string>
+    <string name="label_offline_badge">يعمل بدون إنترنت</string>
+    <string name="label_rules_hint">كل مدينة تجلب موسمها وأيقوناتها الخاصة، انقل العنصر العلوي لرف فارغ أو مطابق</string>
+
+    <!-- Victory Dialog -->
+    <string name="victory_title">أحسنت يا بطل!</string>
+    <string name="victory_title_final">أتممت رحلة الأسواق الأربعة!</string>
+    <string name="victory_subtitle">ترتيب متقن وبائعنا سعيد جداً</string>
+    <string name="victory_subtitle_final">جمعت كل أختام المدن في الصيف والخريف والربيع والشتاء</string>
+    <string name="victory_moves">عدد الحركات: %1$d</string>
+    <string name="victory_coins_earned">+%1$d عملة</string>
+    <string name="victory_best_new">رقم قياسي جديد!</string>
+
+    <!-- Regional Item Names -->
+    <string name="item_baghdad_dates">تمر</string>
+    <string name="item_baghdad_spices">بهارات</string>
+    <string name="item_baghdad_tea">استكان شاي</string>
+    <string name="item_baghdad_pomegranate">رمان</string>
+    <string name="item_baghdad_lantern">فانوس</string>
+
+    <string name="item_marrakesh_tagine">طاجن</string>
+    <string name="item_marrakesh_argan">زيت أركان</string>
+    <string name="item_marrakesh_mint_tea">شاي بالنعناع</string>
+    <string name="item_marrakesh_orange">برتقال</string>
+    <string name="item_marrakesh_lantern">مصباح مغربي</string>
+
+    <string name="item_cairo_mango">مانجو</string>
+    <string name="item_cairo_kahk">كحك العيد</string>
+    <string name="item_cairo_hibiscus">كركديه</string>
+    <string name="item_cairo_lotus">لوتس</string>
+    <string name="item_cairo_lantern">فانوس رمضان</string>
+
+    <string name="item_damascus_jasmine">ياسمين شامي</string>
+    <string name="item_damascus_baklava">بقلاوة</string>
+    <string name="item_damascus_salep">سحلب دافئ</string>
+    <string name="item_damascus_soap">صابون غار</string>
+    <string name="item_damascus_rosewater">ماء ورد</string>
+
+    <!-- Vendor Speech Lines -->
+    <string name="vendor_home_greeting">أهلاً بك في رحلة الأسواق!</string>
+    <string name="vendor_idle_1">لنرتّب رفوف هذا السوق بهدوء</string>
+    <string name="vendor_idle_2">كل رف يتسع لأربعة عناصر</string>
+    <string name="vendor_selected">أين سنضع هذا العنصر؟</string>
+    <string name="vendor_moved">عمل رائع، استمر!</string>
+    <string name="vendor_shelf_done">يا سلام! رفٌّ مرتّب تماماً</string>
+    <string name="vendor_invalid">لا يمكن وضعه هنا الآن</string>
+    <string name="vendor_undo">تراجعنا خطوة بسيطة</string>
+    <string name="vendor_restart">بداية جديدة ونظيفة!</string>
+    <string name="vendor_hint">جرّب النقل بين الرفين المضيئين!</string>
+    <string name="vendor_no_hint">جرّب خطوة التراجع إن احتجت</string>
+    <string name="vendor_night">أجواء المساء هادئة وجميلة!</string>
+    <string name="vendor_day">أشرق الصباح على السوق!</string>
+    <string name="vendor_win">أبدعت! دكاننا صار أجمل بكثير</string>
+
+    <!-- Accessibility Descriptions -->
+    <string name="cd_vendor">شخصية بائع السوق اللطيف</string>
+    <string name="cd_shelf">رف رقم %1$d يحتوي على %2$d من 4 عناصر</string>
+    <string name="cd_shelf_empty">رف رقم %1$d فارغ</string>
+    <string name="cd_shelf_selected">رف رقم %1$d محدد</string>
+    <string name="cd_shelf_complete">رف رقم %1$d مكتمل من نوع %2$s</string>
+    <string name="cd_star_filled">نجمة مكتسبة</string>
+    <string name="cd_star_empty">نجمة غير مكتسبة</string>
+    <string name="cd_lock_icon">مرحلة مغلقة</string>
+    <string name="cd_done_icon">مرحلة مكتملة</string>
+    <string name="cd_undo_icon">تراجع عن آخر حركة</string>
+    <string name="cd_restart_icon">إعادة المرحلة من البداية</string>
+    <string name="cd_levels_icon">فتح خريطة الأسواق</string>
+    <string name="cd_home_icon">العودة للرئيسية</string>
+
+    <!-- Difficulty Tags -->
+    <string name="diff_easy">سهل</string>
+    <string name="diff_medium">متوسط</string>
+    <string name="diff_hard">تحدي</string>
+    <string name="diff_master">خبير السوق</string>
+</resources>

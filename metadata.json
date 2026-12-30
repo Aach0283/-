@@ -1,0 +1,6 @@
+{
+  "name": "سوق الترتيب",
+  "description": "لعبة ألغاز ترتيب عربية هادئة بأسلوب مانغا ناعم في سوق شعبي، تعمل بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
